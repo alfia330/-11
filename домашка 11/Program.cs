@@ -1,6 +1,6 @@
 ﻿using System;
 
-// Это класс из ДЗ 13.1 — его не хватало!
+
 public class Building
 {
     public string Name { get; set; }
